@@ -5,7 +5,19 @@
 <a href="https://www.linkedin.com/in/rahmad-rizki/"><img src="assets/badge-linkedin.svg" alt="LinkedIn" height="44"></a>
 <a href="mailto:rizky.business7@gmail.com"><img src="assets/badge-email.svg" alt="Email" height="44"></a>
 
-<img src="assets/channelflow.svg" alt="Channelflow messaging and booking platform. About 17,700 messages and 3,500 bookings per month across the platform, with an average of 400 AI replies per day. Voice agent in pilot." width="100%">
+<a href="https://rizky-portfolio.pages.dev/demos/nerve-systems"><img src="assets/nerve-systems.svg" alt="The Nerve Systems monitoring portal built with a single Go binary, SQLite and React. Live service map, AI vendor credit tracking and WhatsApp alerts via Fonnte." width="100%"></a>
+
+<details>
+<summary><b>My work on The Nerve Systems</b></summary>
+<br>
+
+Built a lightweight internal monitoring portal (single Go binary + SQLite + React SPA) replacing heavy Prometheus/Grafana stacks. Tracks servers, apps, domains, AI agents, and POS outlets on an interactive service map, alongside AI vendor credit balances and grouped WhatsApp alerting via Fonnte.
+
+[Try the interactive demo](https://rizky-portfolio.pages.dev/demos/nerve-systems)
+
+</details>
+
+<a href="https://rizky-portfolio.pages.dev/demos/channelflow"><img src="assets/channelflow.svg" alt="Channelflow messaging and booking platform. About 17,700 messages and 3,500 bookings per month across the platform, with an average of 400 AI replies per day. Voice agent in pilot." width="100%"></a>
 
 <details>
 <summary><b>My work on Channelflow</b></summary>
@@ -15,9 +27,11 @@ As a Full Stack Developer at PT Unicorn, I develop web and Android features, fro
 
 The platform connects messaging channels, AI replies, booking workflows and staff handoff. Its monthly figures describe platform volume.
 
+[Try the interactive demo](https://rizky-portfolio.pages.dev/demos/channelflow)
+
 </details>
 
-<img src="assets/peopleos.svg" alt="PeopleOS HR platform used by 154 employees, with hiring, training, scheduling, GPS clock-in and leave workflows on web and Android." width="100%">
+<a href="https://rizky-portfolio.pages.dev/demos/peopleos"><img src="assets/peopleos.svg" alt="PeopleOS HR platform used by 154 employees, with hiring, training, scheduling, GPS clock-in and leave workflows on web and Android." width="100%"></a>
 
 <details>
 <summary><b>My work on PeopleOS</b></summary>
@@ -27,9 +41,11 @@ Developed web and mobile features for PeopleOS, an HR platform used by 154 emplo
 
 Built with React, Express, PostgreSQL and React Native with Expo.
 
+[Try the interactive demo](https://rizky-portfolio.pages.dev/demos/peopleos)
+
 </details>
 
-<img src="assets/cms.svg" alt="Unicorn CMS visual website builder. Staff drag and drop more than 20 components to build pages and publish websites." width="100%">
+<a href="https://rizky-portfolio.pages.dev/demos/unicorn-cms"><img src="assets/cms.svg" alt="Unicorn CMS visual website builder. Staff drag and drop more than 20 components to build pages and publish websites." width="100%"></a>
 
 <details>
 <summary><b>My work on Unicorn CMS</b></summary>
@@ -37,12 +53,14 @@ Built with React, Express, PostgreSQL and React Native with Expo.
 
 Built from the initial concept with AI assistance, shaping editor workflows and guiding implementation. The editor includes more than 20 components and is tested with Playwright.
 
+[Try the interactive demo](https://rizky-portfolio.pages.dev/demos/unicorn-cms)
+
 </details>
 
 <details>
 <summary><b>Tools &amp; technologies</b></summary>
 <br>
-<img src="assets/stack.svg" alt="Web and mobile development with React, Next.js, React Native and TypeScript. Backend and data with Node.js and PostgreSQL. AI applications with semantic search, embeddings and RAG. Testing and deployment with Playwright, Docker and cloud platforms." width="100%">
+<img src="assets/stack.svg" alt="Web and mobile development with React, Next.js, React Native and TypeScript. Backend and data with Go, Node.js, SQLite and PostgreSQL. AI applications with semantic search, embeddings and RAG. Testing and deployment with Playwright, Docker and cloud platforms." width="100%">
 </details>
 
 **More work**<br>

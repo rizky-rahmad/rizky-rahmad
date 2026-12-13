@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 396" width="640" height="396" role="img" aria-label="The Nerve Systems monitoring portal shown as an organic brain nerve network radiating from a central Portal to servers, apps, containers and domains, sending WhatsApp alerts when an issue occurs.">
+  <style>
+    .nv-t{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+    .nv-m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .nv-breath{animation:nv-breath 4.5s ease-in-out infinite}
+    .nv-b2{animation-delay:1.1s}.nv-b3{animation-delay:2.2s}
+    .nv-ok{animation:nv-ok 7s infinite}
+    .nv-err{animation:nv-err 7s infinite}
+    .nv-ring{transform-origin:332px 276px;animation:nv-ring 7s ease-out infinite}
+    .nv-dend-err{animation:nv-dend-err 7s infinite}
+    .nv-axon-out{animation:nv-axon-out 7s infinite}
+    .nv-hub-ok{animation:nv-hub-ok 7s infinite}
+    .nv-hub-err{animation:nv-hub-err 7s infinite}
+    .nv-phone-ok{animation:nv-phone-ok 7s infinite}
+    .nv-phone-err{animation:nv-phone-err 7s infinite}
+    @keyframes nv-breath{0%,100%{opacity:.55}50%{opacity:1}}
+    @keyframes nv-ok{0%,20%{opacity:1}26%,82%{opacity:0}88%,100%{opacity:1}}
+    @keyframes nv-err{0%,20%{opacity:0}26%,82%{opacity:1}88%,100%{opacity:0}}
+    @keyframes nv-ring{0%,24%{transform:scale(1);opacity:0}28%{opacity:.8}50%{transform:scale(2.5);opacity:0}100%{transform:scale(2.5);opacity:0}}
+    @keyframes nv-dend-err{0%,22%{stroke:#1e4635}28%,82%{stroke:#ef4444}88%,100%{stroke:#1e4635}}
+    @keyframes nv-hub-ok{0%,42%{opacity:1}48%,82%{opacity:0}88%,100%{opacity:1}}
+    @keyframes nv-hub-err{0%,42%{opacity:0}48%,82%{opacity:1}88%,100%{opacity:0}}
+    @keyframes nv-axon-out{0%,46%{stroke:#1e4635}52%,82%{stroke:#ef4444}88%,100%{stroke:#1e4635}}
+    @keyframes nv-phone-ok{0%,58%{opacity:1}64%,82%{opacity:0}88%,100%{opacity:1}}
+    @keyframes nv-phone-err{0%,58%{opacity:0;transform:translateY(6px)}64%,82%{opacity:1;transform:translateY(0)}88%,100%{opacity:0;transform:translateY(6px)}}
+    @media (prefers-reduced-motion:reduce){.nv-breath,.nv-ok,.nv-hub-ok,.nv-phone-ok{animation:none;opacity:0}.nv-err,.nv-hub-err,.nv-phone-err{animation:none;opacity:1;transform:none}.nv-ring{animation:none;opacity:0}.nv-dend-err,.nv-axon-out{animation:none;stroke:#ef4444}}
+  </style>
+
+  <defs>
+    <radialGradient id="soma-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#22c55e" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="640" height="396" rx="16" fill="#0d1520" stroke="#1e2a38"/>
+
+  <text x="28" y="48" class="nv-t" font-size="26" font-weight="700" fill="#f8fafc">Monitoring portal</text>
+  <text x="612" y="46" class="nv-t" font-size="14" fill="#64748b" text-anchor="end">The Nerve Systems</text>
+  <text x="28" y="76" class="nv-t" font-size="16" fill="#9fb0c3">One nervous system watching every server, app, container, and domain.</text>
+
+  <ellipse cx="216" cy="204" rx="178" ry="102" fill="url(#soma-halo)"/>
+
+  <g fill="none" stroke="#163026" stroke-width="1.1" stroke-linecap="round">
+    <path d="M98 134 Q72 122 52 108"/>
+    <path d="M98 134 Q68 144 46 156"/>
+    <path d="M74 198 Q52 192 38 182"/>
+    <path d="M74 198 Q50 208 38 224"/>
+    <path d="M108 262 Q78 272 56 286"/>
+    <path d="M108 262 Q92 284 82 298"/>
+    <path d="M196 122 Q186 106 168 100"/>
+    <path d="M196 122 Q212 106 232 102"/>
+    <path d="M294 134 Q314 118 336 112"/>
+    <path d="M294 134 Q320 134 344 142"/>
+    <path d="M204 282 Q188 294 170 298"/>
+    <path d="M204 282 Q222 294 242 298"/>
+  </g>
+
+  <g fill="none" stroke="#1e4635" stroke-linecap="round">
+    <path d="M210 200 Q176 184 144 152" stroke-width="2.4"/>
+    <path d="M144 152 Q122 146 98 134" stroke-width="1.8"/>
+    <path d="M144 152 Q112 168 74 198" stroke-width="1.6"/>
+    <path d="M144 152 Q166 134 196 122" stroke-width="1.6"/>
+
+    <path d="M210 200 Q176 220 148 246" stroke-width="2.4"/>
+    <path d="M148 246 Q128 258 108 262" stroke-width="1.8"/>
+    <path d="M148 246 Q172 272 204 282" stroke-width="1.6"/>
+    <path d="M148 246 Q108 232 74 198" stroke-width="1.2" stroke-opacity=".6"/>
+
+    <path d="M210 200 Q242 178 272 148" stroke-width="2.4"/>
+    <path d="M272 148 Q284 138 294 134" stroke-width="1.8"/>
+    <path d="M272 148 Q240 126 196 122" stroke-width="1.2" stroke-opacity=".6"/>
+
+    <path d="M332 276 Q312 272 296 262 Q278 252 264 238 Q238 222 210 200" stroke-width="2.4" class="nv-dend-err"/>
+    <path d="M264 238 Q238 266 204 282" stroke-width="1.3" stroke-opacity=".7"/>
+
+    <path d="M236 200 C310 200 370 200 452 200" stroke-width="2.6" class="nv-axon-out"/>
+  </g>
+
+  <g fill="#4ade80">
+    <circle r="3" opacity="0">
+      <animateMotion dur="4.2s" repeatCount="indefinite" path="M52 108 Q72 122 98 134 Q122 146 144 152 Q176 184 210 200"/>
+      <animate attributeName="opacity" dur="4.2s" repeatCount="indefinite" values="0;0.95;0.95;0" keyTimes="0;0.1;0.85;1"/>
+    </circle>
+    <circle r="3" opacity="0">
+      <animateMotion dur="4.8s" begin="1.4s" repeatCount="indefinite" path="M56 286 Q78 272 108 262 Q128 258 148 246 Q176 220 210 200"/>
+      <animate attributeName="opacity" dur="4.8s" begin="1.4s" repeatCount="indefinite" values="0;0.95;0.95;0" keyTimes="0;0.1;0.85;1"/>
+    </circle>
+    <circle r="3" opacity="0">
+      <animateMotion dur="4.4s" begin="2.6s" repeatCount="indefinite" path="M336 112 Q314 118 294 134 Q284 138 272 148 Q242 178 210 200"/>
+      <animate attributeName="opacity" dur="4.4s" begin="2.6s" repeatCount="indefinite" values="0;0.95;0.95;0" keyTimes="0;0.1;0.85;1"/>
+    </circle>
+  </g>
+
+  <circle r="4.5" fill="#ef4444" opacity="0">
+    <animateMotion dur="7s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.26;0.45;1" calcMode="linear"
+      path="M332 276 Q312 272 296 262 Q278 252 264 238 Q238 222 210 200"/>
+    <animate attributeName="opacity" dur="7s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.25;0.27;0.44;0.46;1"/>
+  </circle>
+
+  <circle r="5" fill="#ef4444" opacity="0">
+    <animateMotion dur="7s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.48;0.61;1" calcMode="linear"
+      path="M236 200 C310 200 370 200 452 200"/>
+    <animate attributeName="opacity" dur="7s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.47;0.49;0.60;0.62;1"/>
+  </circle>
+
+  <g fill="#4ade80" stroke="#0d1520" stroke-width="1.2">
+    <circle cx="52" cy="108" r="4" class="nv-breath"/>
+    <circle cx="46" cy="156" r="4" class="nv-breath nv-b2"/>
+    <circle cx="38" cy="182" r="3.8" class="nv-breath nv-b3"/>
+    <circle cx="38" cy="224" r="3.8" class="nv-breath"/>
+    <circle cx="56" cy="286" r="4" class="nv-breath nv-b2"/>
+    <circle cx="82" cy="298" r="3.8" class="nv-breath nv-b3"/>
+    <circle cx="168" cy="100" r="3.8" class="nv-breath"/>
+    <circle cx="232" cy="102" r="3.8" class="nv-breath nv-b2"/>
+    <circle cx="336" cy="112" r="4" class="nv-breath nv-b3"/>
+    <circle cx="344" cy="142" r="3.8" class="nv-breath"/>
+    <circle cx="170" cy="298" r="3.8" class="nv-breath nv-b2"/>
+    <circle cx="242" cy="298" r="3.8" class="nv-breath"/>
+  </g>
+
+  <g fill="#0b2419" stroke="#22c55e" stroke-width="1.8">
+    <circle cx="98" cy="134" r="7.5"/><circle cx="98" cy="134" r="2.8" fill="#4ade80" stroke="none"/>
+    <circle cx="74" cy="198" r="7.5"/><circle cx="74" cy="198" r="2.8" fill="#4ade80" stroke="none"/>
+    <circle cx="108" cy="262" r="7.5"/><circle cx="108" cy="262" r="2.8" fill="#4ade80" stroke="none"/>
+    <circle cx="196" cy="122" r="7.5"/><circle cx="196" cy="122" r="2.8" fill="#4ade80" stroke="none"/>
+    <circle cx="294" cy="134" r="7.5" stroke="#f59e0b"/><circle cx="294" cy="134" r="2.8" fill="#f59e0b" stroke="none"/>
+    <circle cx="204" cy="282" r="7.5"/><circle cx="204" cy="282" r="2.8" fill="#4ade80" stroke="none"/>
+  </g>
+
+  <circle cx="332" cy="276" r="5" fill="none" stroke="#ef4444" stroke-width="1.8" class="nv-ring"/>
+  <g class="nv-ok">
+    <circle cx="296" cy="262" r="7" fill="#0b2419" stroke="#22c55e" stroke-width="1.8"/><circle cx="296" cy="262" r="2.5" fill="#4ade80"/>
+    <circle cx="332" cy="276" r="5" fill="#4ade80" stroke="#0d1520" stroke-width="1.2"/>
+  </g>
+  <g class="nv-err">
+    <circle cx="296" cy="262" r="7" fill="#2a1215" stroke="#ef4444" stroke-width="1.8"/><circle cx="296" cy="262" r="2.8" fill="#ef4444"/>
+    <circle cx="332" cy="276" r="5.5" fill="#ef4444" stroke="#0d1520" stroke-width="1.2"/>
+  </g>
+
+  <g fill="#0b2419" stroke="#22c55e" stroke-width="2">
+    <circle cx="144" cy="152" r="11.5"/>
+    <circle cx="148" cy="246" r="11.5"/>
+    <circle cx="272" cy="148" r="11.5"/>
+  </g>
+  <g fill="none" stroke="#86efac" stroke-width="1.4" stroke-linecap="round">
+    <rect x="139" y="147.5" width="10" height="3.5" rx=".8"/><rect x="139" y="153" width="10" height="3.5" rx=".8"/>
+    <rect x="143" y="241.5" width="10" height="3.5" rx=".8"/><rect x="143" y="247" width="10" height="3.5" rx=".8"/>
+    <rect x="267" y="143.5" width="10" height="3.5" rx=".8"/><rect x="267" y="149" width="10" height="3.5" rx=".8"/>
+  </g>
+  <g class="nv-ok">
+    <circle cx="264" cy="238" r="11.5" fill="#0b2419" stroke="#22c55e" stroke-width="2"/>
+    <rect x="259" y="233.5" width="10" height="3.5" rx=".8" fill="none" stroke="#86efac" stroke-width="1.4"/>
+    <rect x="259" y="239" width="10" height="3.5" rx=".8" fill="none" stroke="#86efac" stroke-width="1.4"/>
+  </g>
+  <g class="nv-err">
+    <circle cx="264" cy="238" r="11.5" fill="#2a1215" stroke="#ef4444" stroke-width="2"/>
+    <rect x="259" y="233.5" width="10" height="3.5" rx=".8" fill="none" stroke="#fca5a5" stroke-width="1.4"/>
+    <rect x="259" y="239" width="10" height="3.5" rx=".8" fill="none" stroke="#fca5a5" stroke-width="1.4"/>
+  </g>
+
+  <g class="nv-hub-ok">
+    <circle cx="210" cy="200" r="26" fill="#0f2a1c" stroke="#4ade80" stroke-width="2.2"/>
+    <path d="M197 200 h6 l3.5-8 l4.5 16 l3.5-8 h6.5" fill="none" stroke="#4ade80" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g class="nv-hub-err">
+    <circle cx="210" cy="200" r="26" fill="#2a1215" stroke="#ef4444" stroke-width="2.2"/>
+    <path d="M197 200 h6 l3.5-8 l4.5 16 l3.5-8 h6.5" fill="none" stroke="#fca5a5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g class="nv-t" font-size="11" fill="#94a3b8">
+    <text x="210" y="239" text-anchor="middle" font-weight="600" fill="#e2e8f0">Portal</text>
+    <text x="144" y="176" text-anchor="middle">Servers</text>
+    <text x="98" y="120" text-anchor="middle">Apps</text>
+    <text x="296" y="284" text-anchor="middle">Containers</text>
+    <text x="358" y="280" fill="#fca5a5" class="nv-err" font-weight="600">Domain</text>
+    <text x="358" y="280" class="nv-ok">Domains</text>
+  </g>
+
+  <rect x="452" y="106" width="160" height="196" rx="22" fill="#0a111a" stroke="#334155" stroke-width="2"/>
+  <rect x="510" y="114" width="44" height="5" rx="2.5" fill="#334155"/>
+  <text x="532" y="142" class="nv-t" font-size="13" fill="#94a3b8" text-anchor="middle">WhatsApp</text>
+
+  <g class="nv-phone-ok">
+    <rect x="466" y="158" width="132" height="56" rx="10" fill="#0f2a1c" stroke="#22c55e" stroke-opacity=".5"/>
+    <circle cx="482" cy="179" r="5" fill="#4ade80"/>
+    <text x="494" y="183" class="nv-t" font-size="13" font-weight="600" fill="#86efac">All healthy</text>
+    <text x="478" y="203" class="nv-t" font-size="11.5" fill="#94a3b8">No problems</text>
+  </g>
+
+  <g class="nv-phone-err">
+    <rect x="466" y="158" width="132" height="74" rx="10" fill="#2a1215" stroke="#ef4444" stroke-width="1.5"/>
+    <circle cx="482" cy="178" r="5" fill="#ef4444"/>
+    <text x="494" y="182" class="nv-t" font-size="13" font-weight="700" fill="#f8fafc">Domain down</text>
+    <text x="478" y="201" class="nv-t" font-size="11.5" fill="#fca5a5">Critical alert</text>
+    <text x="586" y="222" class="nv-t" font-size="11" font-weight="600" fill="#4ade80" text-anchor="end">Fonnte ✓✓</text>
+  </g>
+
+  <rect x="466" y="246" width="132" height="10" rx="5" fill="#1b2533"/>
+  <rect x="466" y="264" width="88" height="10" rx="5" fill="#1b2533"/>
+
+  <line x1="28" y1="324" x2="612" y2="324" stroke="#1e2a38"/>
+  <text x="28" y="350" class="nv-t" font-size="15" fill="#e2e8f0">Live service map · AI vendor credits · WhatsApp alerts</text>
+  <text x="28" y="372" class="nv-m" font-size="12.5" fill="#64748b">Go · Gin · SQLite · React · TypeScript · Playwright</text>
+</svg>
